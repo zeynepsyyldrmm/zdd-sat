@@ -1,0 +1,12 @@
+ornek,degisken,klauz,sonuc,sure_s,tepe_zdd_dugum,ispat_satiri,ispat/dugum,dogrulandi
+php-3,12,22,UNSAT,0.00,30,119,4.0,evet
+php-4,20,45,UNSAT,0.02,98,602,6.1,evet
+php-5,30,81,UNSAT,0.20,367,3850,10.5,evet
+php-6,42,133,UNSAT,5.78,1575,35020,22.2,-
+parity-8,20,52,UNSAT,0.22,90,617,6.9,evet
+parity-12,32,84,UNSAT,0.02,146,2161,14.8,evet
+parity-16,44,116,UNSAT,0.10,202,27345,135.4,-
+parity-20,56,148,UNSAT,0.11,258,16377,63.5,-
+rand3-20,20,110,UNSAT,0.08,402,1823,4.5,evet
+rand3-30,30,165,UNSAT,2.42,2285,13383,5.9,-
+rand3-40,40,220,UNSAT,129.45,14028,98242,7.0,-
